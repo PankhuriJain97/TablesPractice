@@ -9,19 +9,16 @@ import static com.tablespractice.driver.DriverManager.getDriver;
 
 public class TC_001 extends CommonToAllTest {
 
-
-    private PracticePage practicePage = new PracticePage(getDriver());
-
     @Test(description = "Verify WebTable Example Section is visible", groups = "TC1")
     public void verify_visibility_of_section()
     {
-        Assert.assertTrue(practicePage.isWebTableSectionDisplayed());
+        Assert.assertTrue(practicePage.isWebTableSectionDisplayed(),"Web table section not found");
     }
 
     @Test(description = "Verify Table is visible under the section", groups = "TC1")
     public void verify_visibility_of_Table()
     {
-        Assert.assertTrue(practicePage.isTablePresent());
+        Assert.assertTrue(practicePage.isTablePresent(), "Table is not present");
     }
 
     @Test(description = "Verify table headers")
