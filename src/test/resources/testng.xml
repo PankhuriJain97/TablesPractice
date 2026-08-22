@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="D:/Selenium_projects/untitled">
+        <classes>
+            <class name="com.tablespractice.tests.TC_001">
+                <methods>
+                    <include name="verify_visibility_of_section"/>
+                    <include name="verify_visibility_of_Table"/>
+                    <include name="verify_headers"/>
+                </methods>
+            </class>
+            <class name="com.tablespractice.tests.TC_002">
+                <methods>
+                    <include name="verify_course_price"/>
+                    <include name="verify_number"/>
+                </methods>
+            </class>
+            <class name="com.tablespractice.tests.TC_003">
+                <methods>
+                    <include name="verify_filtered_list"/>
+                    <include name="verify_count"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+</suite>
